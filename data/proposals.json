@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 14:17",
-  "total": 306,
+  "updated_at": "2026-11-30 14:53",
+  "total": 300,
   "proposals": [
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
@@ -1795,6 +1795,14 @@
       "is_updated": false
     },
     {
+      "title": "浅口市鴨方公民館等用途廃止後の跡地売却に係る公募型プロポーザル",
+      "url": "https://www.city.asakuchi.lg.jp/page/23536.html",
+      "prefecture": "岡山県",
+      "org": "浅口市 入札情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "【事業者決定しました】鏡野町放課後児童クラブ運営業務委託　公募型プロポーザルの実施について",
       "url": "https://www.town.kagamino.lg.jp/soshiki/26/16743.html",
       "prefecture": "岡山県",
@@ -1872,6 +1880,14 @@
       "prefecture": "山口県",
       "org": "山口県 入札・調達・売却",
       "category": "コンサル・調査・研究",
+      "is_updated": false
+    },
+    {
+      "title": "河原谷公園遊戯施設等整備工事（設計・施工）に係る公募型プロポーザルを実施します",
+      "url": "https://www.city.yamaguchi.lg.jp/soshiki/78/203243.html",
+      "prefecture": "山口県",
+      "org": "山口市 プロポーザル情報",
+      "category": "建築・設計・土木",
       "is_updated": false
     },
     {
@@ -2272,70 +2288,6 @@
       "prefecture": "山口県",
       "org": "防府市 入札情報",
       "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "防府競輪場選手宿舎業務に係る公募型プロポーザル​",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/syukusya-kettei.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "防府市民設民営放課後児童クラブ運営事業者選定に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/19/houkagojidokurabu-puropo.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "防府市一次産業拠点整備基本設計・実施設計業務に関する公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/22/itijisangyokyotenkihonpuro.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "防府市ひきこもり支援推進業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/59/proposal-hikikomori2026.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "福祉・医療・健康",
-      "is_updated": false
-    },
-    {
-      "title": "防府競輪活性化イベント・ファンサービス業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/propo-event.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "観光・文化・イベント",
-      "is_updated": false
-    },
-    {
-      "title": "電子契約システム導入事業に関する公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/118/kekka.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
-      "title": "デジタル人材育成事業に関する公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/24/dejitarujinzaijigyou.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
-      "title": "【再公募】防府市基幹相談支援センター運営業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/59/proposal-kikan2026-02.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
