@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 14:53",
-  "total": 300,
+  "updated_at": "2026-12-01 22:58",
+  "total": 294,
   "proposals": [
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
@@ -16,14 +16,6 @@
       "prefecture": "島根県",
       "org": "島根県 入札・プロポーザル情報",
       "category": "その他・委託全般",
-      "is_updated": true
-    },
-    {
-      "title": "【観光振興課】テレビ番組等を活用した石見銀山観光プロモーション業務にかかる提案競技について",
-      "url": "https://www.pref.shimane.lg.jp/bid_info/bid_kanko/ginzan_r8pr.html",
-      "prefecture": "島根県",
-      "org": "島根県 入札・プロポーザル情報",
-      "category": "映像・動画・PR・広報",
       "is_updated": true
     },
     {
@@ -395,19 +387,19 @@
       "is_updated": false
     },
     {
+      "title": "【調達公告】令和８年度「とっとり宇宙ビジネスミニ商談会」企画運営業務委託プロポーザル",
+      "url": "https://www.pref.tottori.lg.jp/item/1430057.htm#itemid1430057",
+      "prefecture": "鳥取県",
+      "org": "鳥取県 入札・調達情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "鳥取市障がい者相談支援事業業務委託 公募型プロポーザルの実施について",
       "url": "https://www.city.tottori.lg.jp/page/51446.html",
       "prefecture": "鳥取県",
       "org": "鳥取市 入札・プロポーザル情報",
       "category": "福祉・医療・健康",
-      "is_updated": false
-    },
-    {
-      "title": "【質問及び回答】オンライン英会話事業公募型プロポーザルの実施について",
-      "url": "https://www.city.tottori.lg.jp/page/49594.html",
-      "prefecture": "鳥取県",
-      "org": "鳥取市 入札・プロポーザル情報",
-      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -440,14 +432,6 @@
       "prefecture": "広島県",
       "org": "広島県 企画提案募集等",
       "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "令和８年度広島県内大学合同説明会運営業務公募型プロポーザルの実施について",
-      "url": "https://www.pref.hiroshima.lg.jp/site/nyusatsukeiyaku/r8godosetsumeikai.html",
-      "prefecture": "広島県",
-      "org": "広島県 企画提案募集等",
-      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -543,6 +527,14 @@
       "url": "https://www.pref.hiroshima.lg.jp/site/nyusatsukeiyaku/hiroshima-sake.html",
       "prefecture": "広島県",
       "org": "広島県 企画提案募集等",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "【公募型プロポーザル（WTO）】広島市立学校における太陽光発電設備等導入事業（PPA）",
+      "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055129.html",
+      "prefecture": "広島県",
+      "org": "広島市 プロポーザル・コンペ案件",
       "category": "その他・委託全般",
       "is_updated": false
     },
@@ -1515,7 +1507,7 @@
       "is_updated": false
     },
     {
-      "title": "廿⽇市市留守家庭児童会おやつ提供業務委託に関する公募型プロポーザル",
+      "title": "廿⽇市市留守家庭児童会おやつ提供業務委託に関する公募型プロポーザル（結果の掲載）",
       "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/35/145062.html",
       "prefecture": "広島県",
       "org": "廿日市市 入札・プロポーザル情報",
@@ -1611,16 +1603,24 @@
       "is_updated": false
     },
     {
-      "title": "岡山市立放課後児童クラブ利用料等債権回収等業務に係る企画競争の実施について",
-      "url": "https://www.city.okayama.jp/jigyosha/0000086832.html",
+      "title": "令和9年度岡山市学力アセス業務委託に係る企画競争実施の公示（学校指導課）令和8年12月1日 火曜日",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087322.html",
       "prefecture": "岡山県",
       "org": "岡山市 企画競争情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
     {
-      "title": "令和9年度岡山市学力アセス業務委託に係る企画競争の実施について",
-      "url": "https://www.city.okayama.jp/jigyosha/0000066250.html",
+      "title": "岡山市南役所番号案内表示機等及び広告付行政情報案内モニター設置事業に係る企画競争の実施について（予定情報）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087408.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "岡山市立放課後児童クラブ利用料等債権回収等業務に係る企画競争の実施について",
+      "url": "https://www.city.okayama.jp/jigyosha/0000086832.html",
       "prefecture": "岡山県",
       "org": "岡山市 企画競争情報",
       "category": "その他・委託全般",
@@ -1632,14 +1632,6 @@
       "prefecture": "岡山県",
       "org": "岡山市 企画競争情報",
       "category": "映像・動画・PR・広報",
-      "is_updated": false
-    },
-    {
-      "title": "岡山市中区役所番号案内表示機及び広告付行政情報案内モニター設置事業に係る企画競争の実施について（質問及び回答）",
-      "url": "https://www.city.okayama.jp/jigyosha/0000033739.html",
-      "prefecture": "岡山県",
-      "org": "岡山市 企画競争情報",
-      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -1747,30 +1739,6 @@
       "is_updated": false
     },
     {
-      "title": "邑久小学校・邑久中学校スクールバス運行業務（虫明・長島愛生園線）におけるプロポーザル【質問回答】",
-      "url": "https://www.city.setouchi.lg.jp/soshiki/37/163855.html",
-      "prefecture": "岡山県",
-      "org": "瀬戸内市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "邑久小学校スクールバス運行業務  (上山田線)におけるプロポーザル【質問回答】",
-      "url": "https://www.city.setouchi.lg.jp/soshiki/37/163743.html",
-      "prefecture": "岡山県",
-      "org": "瀬戸内市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "瀬戸内市保護者連絡システム導入業務におけるプロポーザル【質問回答】",
-      "url": "https://www.city.setouchi.lg.jp/soshiki/37/163926.html",
-      "prefecture": "岡山県",
-      "org": "瀬戸内市 入札情報",
-      "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
       "title": "「男女共同参画社会構造調査業務」公募型プロポーザルに関する質問に対する回答",
       "url": "https://www.city.maniwa.lg.jp/soshiki/12/119442.html",
       "prefecture": "岡山県",
@@ -1799,14 +1767,6 @@
       "url": "https://www.city.asakuchi.lg.jp/page/23536.html",
       "prefecture": "岡山県",
       "org": "浅口市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "【事業者決定しました】鏡野町放課後児童クラブ運営業務委託　公募型プロポーザルの実施について",
-      "url": "https://www.town.kagamino.lg.jp/soshiki/26/16743.html",
-      "prefecture": "岡山県",
-      "org": "鏡野町 入札情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
@@ -1883,6 +1843,14 @@
       "is_updated": false
     },
     {
+      "title": "山口市ファミリー・サポート・センター事業運営業務委託に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.yamaguchi.lg.jp/soshiki/58/201430.html",
+      "prefecture": "山口県",
+      "org": "山口市 プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "河原谷公園遊戯施設等整備工事（設計・施工）に係る公募型プロポーザルを実施します",
       "url": "https://www.city.yamaguchi.lg.jp/soshiki/78/203243.html",
       "prefecture": "山口県",
@@ -1893,14 +1861,6 @@
     {
       "title": "放課後児童クラブ「大内臨時学級」運営業務委託に係る公募型プロポーザルの実施について",
       "url": "https://www.city.yamaguchi.lg.jp/soshiki/58/200036.html",
-      "prefecture": "山口県",
-      "org": "山口市 プロポーザル情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "山口市ファミリー・サポート・センター事業運営業務委託に係る公募型プロポーザルの実施について",
-      "url": "https://www.city.yamaguchi.lg.jp/soshiki/58/201430.html",
       "prefecture": "山口県",
       "org": "山口市 プロポーザル情報",
       "category": "その他・委託全般",
@@ -2147,6 +2107,14 @@
       "is_updated": false
     },
     {
+      "title": "新下関市立病院人事給与制度構築等業務に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/166515.html",
+      "prefecture": "山口県",
+      "org": "下関市 入札・プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "功山寺公衆便所新築工事設計委託業務に係る公募型プロポーザルの実施について",
       "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/165018.html",
       "prefecture": "山口県",
@@ -2283,14 +2251,6 @@
       "is_updated": false
     },
     {
-      "title": "防府市休日診療所オンライン診療体制整備等業務に係る公募型プロポーザルを実施します",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/21/online.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
       "title": "第3次岩国市総合計画後期基本計画策定支援業務に係る公募型プロポーザルについて（質問と回答を追加しました）",
       "url": "https://www.city.iwakuni.lg.jp/soshiki/10/119885.html",
       "prefecture": "山口県",
@@ -2304,14 +2264,6 @@
       "prefecture": "山口県",
       "org": "岩国市 プロポーザル情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "岩国市例規集データベース関係委託業務に係る公募型プロポーザルについて",
-      "url": "https://www.city.iwakuni.lg.jp/soshiki/1/119395.html",
-      "prefecture": "山口県",
-      "org": "岩国市 プロポーザル情報",
-      "category": "IT・DX・システム開発",
       "is_updated": false
     },
     {
