@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 08:28",
-  "total": 293,
+  "updated_at": "2026-12-04 21:41",
+  "total": 308,
   "proposals": [
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
@@ -520,6 +520,14 @@
       "prefecture": "広島県",
       "org": "広島県 企画提案募集等",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "【公募型プロポーザル】令和8年度広島市精神障害者アウトリーチ支援業務（南区・西区）",
+      "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055622.html",
+      "prefecture": "広島県",
+      "org": "広島市 プロポーザル・コンペ案件",
+      "category": "コンサル・調査・研究",
       "is_updated": false
     },
     {
@@ -1283,6 +1291,14 @@
       "is_updated": false
     },
     {
+      "title": "【11/6更新】呉市苗代市有地の売却等優先交渉権者の決定に係る公募型プロポーザル",
+      "url": "https://www.city.kure.lg.jp/soshiki/40/kure-naeshiroshiyuuchi.html",
+      "prefecture": "広島県",
+      "org": "呉市 プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "【公募型プロポーザル】（仮称）公園アパート建設工事に伴う基本設計及び実施設計業務",
       "url": "https://www.city.kure.lg.jp/soshiki/46/kouenpuropo.html",
       "prefecture": "広島県",
@@ -1587,11 +1603,19 @@
       "is_updated": false
     },
     {
-      "title": "岡山県立東岡山工業高等学校　「世界のＴＯＫＯへ！」グローカル国際人材育成事業（教員・生徒対象）業務に係る公募型プロポーザルの公告について",
-      "url": "https://www.pref.okayama.jp/site/321/1066874.html",
+      "title": "2027年国際園芸博覧会屋内出展詳細設計等業務に関する公募型プロポーザル（技術提案）結果の公表",
+      "url": "https://www.pref.okayama.jp/site/321/1064349.html",
       "prefecture": "岡山県",
       "org": "岡山県 入札・プロポーザル情報",
-      "category": "教育・研修・ワークショップ",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
+      "title": "サンノゼ市桃太郎像再設置プロジェクト動画制作業務委託に係る企画競争の実施について（質問及び回答）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087448.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -1707,6 +1731,22 @@
       "is_updated": false
     },
     {
+      "title": "笠岡市避難行動要支援者台帳システム構築業務に係る公募型プロポーザルについて",
+      "url": "https://www.city.kasaoka.okayama.jp/soshiki/19/75717.html",
+      "prefecture": "岡山県",
+      "org": "笠岡市 入札情報",
+      "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
+      "title": "笠岡市新病院建設工事に係る通信部門委託予定者選定（公募型プロポーザル方式）について（令和7年10月10日更新）",
+      "url": "https://www.city.kasaoka.okayama.jp/soshiki/56/69791.html",
+      "prefecture": "岡山県",
+      "org": "笠岡市 入札情報",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
       "title": "【公募型プロポーザル】入札契約関連事務システム導入業務",
       "url": "https://www.city.niimi.okayama.jp/business/business_detail/index/7913",
       "prefecture": "岡山県",
@@ -1784,14 +1824,6 @@
       "prefecture": "岡山県",
       "org": "久米南町 入札情報",
       "category": "福祉・医療・健康",
-      "is_updated": false
-    },
-    {
-      "title": "「やまぐち未来躍進プラン」インフォメーションボード企画・制作業務に係る公募型プロポーザルの実施について",
-      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/19/369232.html",
-      "prefecture": "山口県",
-      "org": "山口県 入札・調達・売却",
-      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -2099,6 +2131,14 @@
       "is_updated": false
     },
     {
+      "title": "下関市標準準拠システム（子ども・子育て支援）導入業務に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/141235.html",
+      "prefecture": "山口県",
+      "org": "下関市 入札・プロポーザル情報",
+      "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
       "title": "新下関市立病院人事給与制度構築等業務に係る公募型プロポーザルの実施について",
       "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/166515.html",
       "prefecture": "山口県",
@@ -2239,6 +2279,86 @@
       "url": "https://www.city.shunan.lg.jp/soshiki/40/80582.html",
       "prefecture": "山口県",
       "org": "周南市 プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "防府市休日診療所オンライン診療体制整備等業務に係る公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/21/online.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
+      "title": "防府競輪場選手宿舎業務に係る公募型プロポーザル​",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/syukusya-kettei.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "防府市民設民営放課後児童クラブ運営事業者選定に係る公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/19/houkagojidokurabu-puropo.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "防府市一次産業拠点整備基本設計・実施設計業務に関する公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/22/itijisangyokyotenkihonpuro.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
+      "title": "防府市ひきこもり支援推進業務に係る公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/59/proposal-hikikomori2026.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "福祉・医療・健康",
+      "is_updated": false
+    },
+    {
+      "title": "防府競輪活性化イベント・ファンサービス業務に係る公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/propo-event.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "観光・文化・イベント",
+      "is_updated": false
+    },
+    {
+      "title": "電子契約システム導入事業に関する公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/118/kekka.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
+      "title": "デジタル人材育成事業に関する公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/24/dejitarujinzaijigyou.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
+      "title": "【再公募】防府市基幹相談支援センター運営業務に係る公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/59/proposal-kikan2026-02.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "福祉・医療・健康",
+      "is_updated": false
+    },
+    {
+      "title": "防府競輪場フードコートテナント業務に係る公募型プロポーザル",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/foodcourt-proposal2026-kettei.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
