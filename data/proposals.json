@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 14:32",
-  "total": 308,
+  "updated_at": "2026-12-07 14:55",
+  "total": 310,
   "proposals": [
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
@@ -315,7 +315,7 @@
       "is_updated": false
     },
     {
-      "title": "益田市防災情報提供システム整備事業の公募（公募型プロポーザル）について",
+      "title": "益田市防災情報提供システム整備事業の公募（公募型プロポーザル）について【質問に対する回答を追記しました】",
       "url": "https://www.city.masuda.lg.jp/shigoto_sangyo/nyusatsu_keiyaku/kobogataproposal/8447.html",
       "prefecture": "島根県",
       "org": "益田市 入札・契約情報",
@@ -528,6 +528,14 @@
       "prefecture": "広島県",
       "org": "広島市 プロポーザル・コンペ案件",
       "category": "コンサル・調査・研究",
+      "is_updated": false
+    },
+    {
+      "title": "【公募型プロポーザル】使用済小型家電回収ボックス設置等に係る連携事業者募集",
+      "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1046169/1055566.html",
+      "prefecture": "広島県",
+      "org": "広島市 プロポーザル・コンペ案件",
+      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -2248,6 +2256,14 @@
       "prefecture": "山口県",
       "org": "宇部市 入札・プロポーザル情報",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "宇部市障害者相談支援事業委託に係る公募型プロポーザル参加者募集",
+      "url": "https://www.city.ube.yamaguchi.jp/boshu/boshuu_shigoto/boshu_nyuusatsu/1031105.html",
+      "prefecture": "山口県",
+      "org": "宇部市 入札・プロポーザル情報",
+      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
