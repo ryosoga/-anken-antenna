@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 14:55",
-  "total": 310,
+  "updated_at": "2026-12-08 18:37",
+  "total": 311,
   "proposals": [
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
@@ -387,6 +387,14 @@
       "is_updated": false
     },
     {
+      "title": "【調達公告】令和８年度「とっとり宇宙ビジネスミニ商談会」企画運営業務委託プロポーザル",
+      "url": "https://www.pref.tottori.lg.jp/item/1430057.htm#itemid1430057",
+      "prefecture": "鳥取県",
+      "org": "鳥取県 入札・調達情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "鳥取市障がい者相談支援事業業務委託 公募型プロポーザルの実施について",
       "url": "https://www.city.tottori.lg.jp/page/51446.html",
       "prefecture": "鳥取県",
@@ -416,6 +424,14 @@
       "prefecture": "鳥取県",
       "org": "公立鳥取環境大学 入札・公募情報",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "令和８年12月８日公告「令和９年度就活キックオフイベント運営・広報業務公募型プロポーザル」の実施について",
+      "url": "https://www.pref.hiroshima.lg.jp/site/nyusatsukeiyaku/kickofevent-09.html",
+      "prefecture": "広島県",
+      "org": "広島県 企画提案募集等",
+      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -1611,14 +1627,6 @@
       "is_updated": false
     },
     {
-      "title": "2027年国際園芸博覧会屋内出展詳細設計等業務に関する公募型プロポーザル（技術提案）結果の公表",
-      "url": "https://www.pref.okayama.jp/site/321/1064349.html",
-      "prefecture": "岡山県",
-      "org": "岡山県 入札・プロポーザル情報",
-      "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
       "title": "サンノゼ市桃太郎像再設置プロジェクト動画制作業務委託に係る企画競争の実施について（質問及び回答）",
       "url": "https://www.city.okayama.jp/jigyosha/0000087448.html",
       "prefecture": "岡山県",
@@ -1799,14 +1807,6 @@
       "url": "https://www.city.maniwa.lg.jp/soshiki/150/117185.html",
       "prefecture": "岡山県",
       "org": "真庭市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "浅口市鴨方公民館等用途廃止後の跡地売却に係る公募型プロポーザル",
-      "url": "https://www.city.asakuchi.lg.jp/page/23536.html",
-      "prefecture": "岡山県",
-      "org": "浅口市 入札情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
@@ -2267,11 +2267,19 @@
       "is_updated": false
     },
     {
-      "title": "宇部市石炭記念館デジタルコンテンツ等制作業務委託に係る公募型プロポーザル参加者募集",
-      "url": "https://www.city.ube.yamaguchi.jp/boshu/boshuu_shigoto/boshu_nyuusatsu/1029338.html",
+      "title": "周南市公共施設等LED照明設備賃貸借に係る公募型プロポーザルの実施について（令和8年度）結果公表",
+      "url": "https://www.city.shunan.lg.jp/soshiki/18/152579.html",
       "prefecture": "山口県",
-      "org": "宇部市 入札・プロポーザル情報",
-      "category": "映像・動画・PR・広報",
+      "org": "周南市 プロポーザル情報",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
+      "title": "令和8年度ボートレース徳山グルメイベント開催運営業務委託に係るプロポーザルの実施について",
+      "url": "https://www.city.shunan.lg.jp/soshiki/72/155862.html",
+      "prefecture": "山口県",
+      "org": "周南市 プロポーザル情報",
+      "category": "観光・文化・イベント",
       "is_updated": false
     },
     {
@@ -2283,18 +2291,18 @@
       "is_updated": false
     },
     {
-      "title": "周南市公共施設等LED照明設備賃貸借に係る公募型プロポーザルの実施について（令和8年度）",
-      "url": "https://www.city.shunan.lg.jp/soshiki/18/152579.html",
-      "prefecture": "山口県",
-      "org": "周南市 プロポーザル情報",
-      "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
       "title": "徳山駅周辺官民連携管理運営事業に係る実施方針の公表及び説明会の開催(「公募型プロポーザルについて」を追加）",
       "url": "https://www.city.shunan.lg.jp/soshiki/40/80582.html",
       "prefecture": "山口県",
       "org": "周南市 プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "「萩・ひとに出会う旅」企画運営業務に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.hagi.lg.jp/site/teijyu/h62159.html",
+      "prefecture": "山口県",
+      "org": "萩市 入札情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
