@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 18:37",
-  "total": 311,
+  "updated_at": "2026-12-09 18:17",
+  "total": 312,
   "proposals": [
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
@@ -9,14 +9,6 @@
       "org": "島根県 入札・プロポーザル情報",
       "category": "その他・委託全般",
       "is_updated": false
-    },
-    {
-      "title": "【東部県民センター】自動車税申告受付等業務に係る提案競技について",
-      "url": "https://www.pref.shimane.lg.jp/bid_info/bid_toubu_kemmin/automobile-tax-return.html",
-      "prefecture": "島根県",
-      "org": "島根県 入札・プロポーザル情報",
-      "category": "その他・委託全般",
-      "is_updated": true
     },
     {
       "title": "保育所入所管理業務改善委託プロポーザル",
@@ -315,7 +307,7 @@
       "is_updated": false
     },
     {
-      "title": "益田市防災情報提供システム整備事業の公募（公募型プロポーザル）について【質問に対する回答を追記しました】",
+      "title": "益田市防災情報提供システム整備事業の公募（公募型プロポーザル）について【12/9更新】",
       "url": "https://www.city.masuda.lg.jp/shigoto_sangyo/nyusatsu_keiyaku/kobogataproposal/8447.html",
       "prefecture": "島根県",
       "org": "益田市 入札・契約情報",
@@ -328,6 +320,14 @@
       "prefecture": "島根県",
       "org": "江津市 入札・契約情報",
       "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
+      "title": "【調達公告】令和９年度鳥取県基幹的情報発信業務プロポーザル選考（2026年12月9日）",
+      "url": "https://www.pref.tottori.lg.jp/330976.htm",
+      "prefecture": "鳥取県",
+      "org": "鳥取県 入札・調達情報",
+      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -1635,14 +1635,6 @@
       "is_updated": false
     },
     {
-      "title": "令和9年度岡山市学力アセス業務委託に係る企画競争実施の公示（学校指導課）令和8年12月1日 火曜日",
-      "url": "https://www.city.okayama.jp/jigyosha/0000087322.html",
-      "prefecture": "岡山県",
-      "org": "岡山市 企画競争情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
       "title": "岡山市南役所番号案内表示機等及び広告付行政情報案内モニター設置事業に係る企画競争の実施について（予定情報）",
       "url": "https://www.city.okayama.jp/jigyosha/0000087408.html",
       "prefecture": "岡山県",
@@ -1808,6 +1800,14 @@
       "prefecture": "岡山県",
       "org": "真庭市 入札情報",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "「真庭市地域おこし協力隊活動管理等業務」公募型プロポーザルの実施について【3月19日審査結果】",
+      "url": "https://www.city.maniwa.lg.jp/soshiki/4/112627.html",
+      "prefecture": "岡山県",
+      "org": "真庭市 入札情報",
+      "category": "まちづくり・地域活性化",
       "is_updated": false
     },
     {
@@ -2139,6 +2139,14 @@
       "is_updated": false
     },
     {
+      "title": "「新下関市立病院人事給与制度構築等業務に係る公募型プロポーザル」質問に対する回答書",
+      "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/166895.html",
+      "prefecture": "山口県",
+      "org": "下関市 入札・プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "下関市標準準拠システム（子ども・子育て支援）導入業務に係る公募型プロポーザルの実施について",
       "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/141235.html",
       "prefecture": "山口県",
@@ -2283,14 +2291,6 @@
       "is_updated": false
     },
     {
-      "title": "ボートレース徳山公式ホームページリニューアル改修業務委託に係るプロポーザルの実施について",
-      "url": "https://www.city.shunan.lg.jp/soshiki/72/155140.html",
-      "prefecture": "山口県",
-      "org": "周南市 プロポーザル情報",
-      "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
       "title": "徳山駅周辺官民連携管理運営事業に係る実施方針の公表及び説明会の開催(「公募型プロポーザルについて」を追加）",
       "url": "https://www.city.shunan.lg.jp/soshiki/40/80582.html",
       "prefecture": "山口県",
@@ -2304,6 +2304,14 @@
       "prefecture": "山口県",
       "org": "萩市 入札情報",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "防府市地域包括支援センター運営業務に係る公募型プロポーザルについて（募集終了のお知らせ）",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/60/houkatsuitaku2026-1.html",
+      "prefecture": "山口県",
+      "org": "防府市 入札情報",
+      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
