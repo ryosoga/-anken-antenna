@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 18:17",
-  "total": 312,
+  "updated_at": "2026-12-10 21:43",
+  "total": 313,
   "proposals": [
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
@@ -336,14 +336,6 @@
       "prefecture": "鳥取県",
       "org": "鳥取県 入札・調達情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "【調達公告】理工系等の女性が少ない分野の魅力発信ツール作成及び情報発信等業務委託プロポーザル",
-      "url": "https://www.pref.tottori.lg.jp/330428.htm",
-      "prefecture": "鳥取県",
-      "org": "鳥取県 入札・調達情報",
-      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -1635,6 +1627,14 @@
       "is_updated": false
     },
     {
+      "title": "令和9年度岡山市学力アセス業務委託に係る企画競争実施の公示（学校指導課）令和8年12月1日 火曜日",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087322.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "岡山市南役所番号案内表示機等及び広告付行政情報案内モニター設置事業に係る企画競争の実施について（予定情報）",
       "url": "https://www.city.okayama.jp/jigyosha/0000087408.html",
       "prefecture": "岡山県",
@@ -1872,6 +1872,14 @@
       "prefecture": "山口県",
       "org": "山口県 入札・調達・売却",
       "category": "コンサル・調査・研究",
+      "is_updated": false
+    },
+    {
+      "title": "（受付終了）山口県モビリティデータ連携基盤構築業務委託に係る公募型プロポーザルの実施について",
+      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/94/345192.html",
+      "prefecture": "山口県",
+      "org": "山口県 入札・調達・売却",
+      "category": "IT・DX・システム開発",
       "is_updated": false
     },
     {
