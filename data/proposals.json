@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-10 21:43",
-  "total": 313,
+  "updated_at": "2026-12-11 22:25",
+  "total": 316,
   "proposals": [
+    {
+      "title": "【総務部管財課】島根県有庁舎等施設管理業務提案競技について",
+      "url": "https://www.pref.shimane.lg.jp/bid_info/bid_kanzai/shisetsukanri-teian.html",
+      "prefecture": "島根県",
+      "org": "島根県 入札・プロポーザル情報",
+      "category": "建築・設計・土木",
+      "is_updated": true
+    },
     {
       "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
       "url": "https://www.pref.shimane.lg.jp/bid_info/bid_kanzai/uketukeoyobidenwakoukan.html",
@@ -288,6 +296,14 @@
       "prefecture": "島根県",
       "org": "松江市 入札・契約情報",
       "category": "観光・文化・イベント",
+      "is_updated": false
+    },
+    {
+      "title": "松江歴史館企画展「松江の奇才・荒川亀斎」広報物製作業務委託プロポーザル",
+      "url": "https://www.city.matsue.lg.jp/boshuu/27002.html",
+      "prefecture": "島根県",
+      "org": "松江市 入札・契約情報",
+      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -1491,6 +1507,14 @@
       "is_updated": false
     },
     {
+      "title": "令和9年度東広島市子育てサポート研修業務に係るプロポーザルについて",
+      "url": "https://www.city.higashihiroshima.lg.jp/sangyo/nyusatsu/1/46610.html",
+      "prefecture": "広島県",
+      "org": "東広島市 PFI・プロポーザル",
+      "category": "教育・研修・ワークショップ",
+      "is_updated": false
+    },
+    {
       "title": "高機能消防指令システム更新整備業務に係る公募型プロポーザルの実施について",
       "url": "https://www.city.onomichi.hiroshima.jp/soshiki/47/90930.html",
       "prefecture": "広島県",
@@ -1619,6 +1643,22 @@
       "is_updated": false
     },
     {
+      "title": "令和9年度外国語指導助手派遣業務企画競争実施の公示（学校指導課）令和8年12月11日（金曜日）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000066737.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "令和9年度岡山市学力アセス業務委託に係る企画競争実施について（質問及び回答）（学校指導課）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087689.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "サンノゼ市桃太郎像再設置プロジェクト動画制作業務委託に係る企画競争の実施について（質問及び回答）",
       "url": "https://www.city.okayama.jp/jigyosha/0000087448.html",
       "prefecture": "岡山県",
@@ -1744,14 +1784,6 @@
       "prefecture": "岡山県",
       "org": "笠岡市 入札情報",
       "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
-      "title": "笠岡市新病院建設工事に係る通信部門委託予定者選定（公募型プロポーザル方式）について（令和7年10月10日更新）",
-      "url": "https://www.city.kasaoka.okayama.jp/soshiki/56/69791.html",
-      "prefecture": "岡山県",
-      "org": "笠岡市 入札情報",
-      "category": "建築・設計・土木",
       "is_updated": false
     },
     {
@@ -2184,14 +2216,6 @@
       "prefecture": "山口県",
       "org": "下関市 入札・プロポーザル情報",
       "category": "映像・動画・PR・広報",
-      "is_updated": false
-    },
-    {
-      "title": "下関市ボートレース企業局公営企業会計システム導入業務に係る公募型プロポーザルへの質問に対する回答について",
-      "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/164842.html",
-      "prefecture": "山口県",
-      "org": "下関市 入札・プロポーザル情報",
-      "category": "IT・DX・システム開発",
       "is_updated": false
     },
     {
