@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 20:25",
-  "total": 316,
+  "updated_at": "2026-12-14 21:08",
+  "total": 314,
   "proposals": [
     {
       "title": "【総務部管財課】島根県有庁舎等施設管理業務提案競技について",
@@ -339,6 +339,14 @@
       "is_updated": false
     },
     {
+      "title": "【調達公告】令和９～11年度テレビスポット素材制作業務プロポーザル（2026年12月14日）",
+      "url": "https://www.pref.tottori.lg.jp/331177.htm",
+      "prefecture": "鳥取県",
+      "org": "鳥取県 入札・調達情報",
+      "category": "映像・動画・PR・広報",
+      "is_updated": false
+    },
+    {
       "title": "【調達公告】令和９年度鳥取県基幹的情報発信業務プロポーザル選考（2026年12月9日）",
       "url": "https://www.pref.tottori.lg.jp/330976.htm",
       "prefecture": "鳥取県",
@@ -392,14 +400,6 @@
       "prefecture": "鳥取県",
       "org": "鳥取県 入札・調達情報",
       "category": "コンサル・調査・研究",
-      "is_updated": false
-    },
-    {
-      "title": "【調達公告】令和８年度「とっとり宇宙ビジネスミニ商談会」企画運営業務委託プロポーザル",
-      "url": "https://www.pref.tottori.lg.jp/item/1430057.htm#itemid1430057",
-      "prefecture": "鳥取県",
-      "org": "鳥取県 入札・調達情報",
-      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -1691,14 +1691,6 @@
       "is_updated": false
     },
     {
-      "title": "サンノゼ市桃太郎像再設置プロジェクト動画制作業務委託に係る企画競争の実施について",
-      "url": "https://www.city.okayama.jp/jigyosha/0000086398.html",
-      "prefecture": "岡山県",
-      "org": "岡山市 企画競争情報",
-      "category": "映像・動画・PR・広報",
-      "is_updated": false
-    },
-    {
       "title": "倉敷市アンテナショップ「クラシキ」店舗運営業務にかかるプロポーザルを実施します。",
       "url": "https://www.city.kurashiki.okayama.jp/business/contract/1013065/1014314/1027756.html",
       "prefecture": "岡山県",
@@ -2336,14 +2328,6 @@
       "prefecture": "山口県",
       "org": "萩市 入札情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "防府市地域包括支援センター運営業務に係る公募型プロポーザルについて（募集終了のお知らせ）",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/60/houkatsuitaku2026-1.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
