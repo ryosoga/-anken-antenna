@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 21:08",
-  "total": 314,
+  "updated_at": "2026-12-16 03:03",
+  "total": 318,
   "proposals": [
     {
       "title": "【総務部管財課】島根県有庁舎等施設管理業務提案競技について",
@@ -304,6 +304,22 @@
       "prefecture": "島根県",
       "org": "松江市 入札・契約情報",
       "category": "映像・動画・PR・広報",
+      "is_updated": false
+    },
+    {
+      "title": "「浜田市シルバーハウジング生活援助員派遣事業業務委託」事業者選定に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.hamada.shimane.jp/www/contents/1793066870466/index.html",
+      "prefecture": "島根県",
+      "org": "浜田市 入札・調達情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "「浜田市ひきこもり支援事業業務委託」事業者選定に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.hamada.shimane.jp/www/contents/1797237816711/index.html",
+      "prefecture": "島根県",
+      "org": "浜田市 入札・調達情報",
+      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
@@ -1515,6 +1531,14 @@
       "is_updated": false
     },
     {
+      "title": "尾道市次世代教育ネットワーク構築業務に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.onomichi.hiroshima.jp/soshiki/63/95067.html",
+      "prefecture": "広島県",
+      "org": "尾道市 入札・プロポーザル情報",
+      "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
       "title": "高機能消防指令システム更新整備業務に係る公募型プロポーザルの実施について",
       "url": "https://www.city.onomichi.hiroshima.jp/soshiki/47/90930.html",
       "prefecture": "広島県",
@@ -1632,14 +1656,6 @@
       "prefecture": "岡山県",
       "org": "岡山県 入札・プロポーザル情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "岡山県内公立学校の働き方改革に係る勤務実態分析等委託業務に関する企画提案結果の公表",
-      "url": "https://www.pref.okayama.jp/site/321/1067125.html",
-      "prefecture": "岡山県",
-      "org": "岡山県 入札・プロポーザル情報",
-      "category": "コンサル・調査・研究",
       "is_updated": false
     },
     {
@@ -1904,6 +1920,14 @@
       "prefecture": "山口県",
       "org": "山口県 入札・調達・売却",
       "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
+      "title": "山口市都市核づくりに係る立体模型製作業務に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.yamaguchi.lg.jp/soshiki/200/204459.html",
+      "prefecture": "山口県",
+      "org": "山口市 プロポーザル情報",
+      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -2285,6 +2309,14 @@
     {
       "title": "プロポーザルガイドライン",
       "url": "https://www.city.ube.yamaguchi.jp/boshu/boshuu_shigoto/boshu_nyuusatsu/1024709/index.html",
+      "prefecture": "山口県",
+      "org": "宇部市 入札・プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "宇部市岬地区市有地活用事業者選定公募型プロポーザル参加者募集",
+      "url": "https://www.city.ube.yamaguchi.jp/boshu/boshuu_shigoto/boshu_nyuusatsu/1031109.html",
       "prefecture": "山口県",
       "org": "宇部市 入札・プロポーザル情報",
       "category": "その他・委託全般",
