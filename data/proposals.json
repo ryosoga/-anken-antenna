@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 03:03",
-  "total": 318,
+  "updated_at": "2026-12-16 19:54",
+  "total": 319,
   "proposals": [
     {
       "title": "【総務部管財課】島根県有庁舎等施設管理業務提案競技について",
@@ -411,14 +411,6 @@
       "is_updated": false
     },
     {
-      "title": "【調達公告】「走行中給電実証実験」に向けたFS調査等業務委託プロポーザル",
-      "url": "https://www.pref.tottori.lg.jp/item/1430652.htm",
-      "prefecture": "鳥取県",
-      "org": "鳥取県 入札・調達情報",
-      "category": "コンサル・調査・研究",
-      "is_updated": false
-    },
-    {
       "title": "鳥取市障がい者相談支援事業業務委託 公募型プロポーザルの実施について",
       "url": "https://www.city.tottori.lg.jp/page/51446.html",
       "prefecture": "鳥取県",
@@ -439,14 +431,6 @@
       "url": "https://www.city.sakaiminato.lg.jp/index.php?view=120928",
       "prefecture": "鳥取県",
       "org": "境港市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "公立鳥取環境大学食堂の営業を受託する事業者の選定に係る公募型プロポーザルの実施について",
-      "url": "https://www.kankyo-u.ac.jp/about/publicoffering/bid/20260929/",
-      "prefecture": "鳥取県",
-      "org": "公立鳥取環境大学 入札・公募情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
@@ -1651,11 +1635,27 @@
       "is_updated": false
     },
     {
+      "title": "安芸高田市書かない窓口導入業務　公募型プロポーザル　公告",
+      "url": "https://www.akitakata.jp/ja/shisei/section/dx/kakkanai_proposal_notice/",
+      "prefecture": "広島県",
+      "org": "安芸高田市 入札情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "韓国からの訪日個人旅行者誘客促進事業実施に係る業務の公募型プロポーザル（技術提案）結果の公表",
       "url": "https://www.pref.okayama.jp/site/321/1069144.html",
       "prefecture": "岡山県",
       "org": "岡山県 入札・プロポーザル情報",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "岡山市公民館等47施設LED化ESCO事業に係る企画競争の実施について",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087509.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "建築・設計・土木",
       "is_updated": false
     },
     {
@@ -1872,6 +1872,14 @@
       "prefecture": "岡山県",
       "org": "久米南町 入札情報",
       "category": "福祉・医療・健康",
+      "is_updated": false
+    },
+    {
+      "title": "令和8年度山口県クビアカツヤカミキリ地域防除戦略策定業務の公募型プロポーザルの実施について",
+      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/41/373216.html",
+      "prefecture": "山口県",
+      "org": "山口県 入札・調達・売却",
+      "category": "その他・委託全般",
       "is_updated": false
     },
     {
