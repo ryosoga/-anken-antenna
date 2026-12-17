@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 19:54",
-  "total": 319,
+  "updated_at": "2026-12-17 13:28",
+  "total": 315,
   "proposals": [
     {
       "title": "【総務部管財課】島根県有庁舎等施設管理業務提案競技について",
@@ -347,6 +347,14 @@
       "is_updated": false
     },
     {
+      "title": "大田市上下水道料金システム更新業務に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.oda.lg.jp/ohda_city/city_organization/25/35/241/12495/11566",
+      "prefecture": "島根県",
+      "org": "大田市 入札情報",
+      "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
       "title": "江津市文書管理・電子決裁システム導入構築業務委託に係る公募型プロポーザルを実施します",
       "url": "https://www.city.gotsu.lg.jp/soshiki/4/32002.html",
       "prefecture": "島根県",
@@ -403,14 +411,6 @@
       "is_updated": false
     },
     {
-      "title": "【公募型プロポーザル】令和８年度生成AIを活用したサービス業企業伴走支援等及びサイバーセキュリティ強化支援業務委託プロポーザル",
-      "url": "https://www.pref.tottori.lg.jp/item/1238761.htm#itemid1238761",
-      "prefecture": "鳥取県",
-      "org": "鳥取県 入札・調達情報",
-      "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
       "title": "鳥取市障がい者相談支援事業業務委託 公募型プロポーザルの実施について",
       "url": "https://www.city.tottori.lg.jp/page/51446.html",
       "prefecture": "鳥取県",
@@ -432,14 +432,6 @@
       "prefecture": "鳥取県",
       "org": "境港市 入札情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "令和８年12月８日公告「令和９年度就活キックオフイベント運営・広報業務公募型プロポーザル」の実施について",
-      "url": "https://www.pref.hiroshima.lg.jp/site/nyusatsukeiyaku/kickofevent-09.html",
-      "prefecture": "広島県",
-      "org": "広島県 企画提案募集等",
-      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -1691,14 +1683,6 @@
       "is_updated": false
     },
     {
-      "title": "岡山市南役所番号案内表示機等及び広告付行政情報案内モニター設置事業に係る企画競争の実施について（予定情報）",
-      "url": "https://www.city.okayama.jp/jigyosha/0000087408.html",
-      "prefecture": "岡山県",
-      "org": "岡山市 企画競争情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
       "title": "岡山市立放課後児童クラブ利用料等債権回収等業務に係る企画競争の実施について",
       "url": "https://www.city.okayama.jp/jigyosha/0000086832.html",
       "prefecture": "岡山県",
@@ -1832,22 +1816,6 @@
       "prefecture": "岡山県",
       "org": "真庭市 入札情報",
       "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "真庭市脱炭素社会に向けた市民会議等運営業務に係る公募型プロポーザル実施について",
-      "url": "https://www.city.maniwa.lg.jp/soshiki/150/117185.html",
-      "prefecture": "岡山県",
-      "org": "真庭市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "「真庭市地域おこし協力隊活動管理等業務」公募型プロポーザルの実施について【3月19日審査結果】",
-      "url": "https://www.city.maniwa.lg.jp/soshiki/4/112627.html",
-      "prefecture": "岡山県",
-      "org": "真庭市 入札情報",
-      "category": "まちづくり・地域活性化",
       "is_updated": false
     },
     {
