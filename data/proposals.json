@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-17 13:28",
+  "updated_at": "2026-12-18 12:45",
   "total": 315,
   "proposals": [
+    {
+      "title": "【選挙管理委員会】統一地方選挙啓発事業委託に係る企画提案競技の実施",
+      "url": "https://www.pref.shimane.lg.jp/bid_info/bid_shichoson/R9touitsu.html",
+      "prefecture": "島根県",
+      "org": "島根県 入札・プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
     {
       "title": "【総務部管財課】島根県有庁舎等施設管理業務提案競技について",
       "url": "https://www.pref.shimane.lg.jp/bid_info/bid_kanzai/shisetsukanri-teian.html",
@@ -1291,6 +1299,14 @@
       "is_updated": false
     },
     {
+      "title": "【公募型プロポーザル】横川駅周辺における分煙施設の実験的設置による効果の検証に係る調査の企画・運営等業務",
+      "url": "https://www.city.hiroshima.lg.jp/business/nyusatsu/1006046/1006060/1055923.html",
+      "prefecture": "広島県",
+      "org": "広島市 プロポーザル・コンペ案件",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
       "title": "福山市におけるプロポーザル方式について",
       "url": "https://www.city.fukuyama.hiroshima.jp/soshiki/keiyaku/171441.html",
       "prefecture": "広島県",
@@ -1664,14 +1680,6 @@
       "prefecture": "岡山県",
       "org": "岡山市 企画競争情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "サンノゼ市桃太郎像再設置プロジェクト動画制作業務委託に係る企画競争の実施について（質問及び回答）",
-      "url": "https://www.city.okayama.jp/jigyosha/0000087448.html",
-      "prefecture": "岡山県",
-      "org": "岡山市 企画競争情報",
-      "category": "映像・動画・PR・広報",
       "is_updated": false
     },
     {
@@ -2327,14 +2335,6 @@
       "url": "https://www.city.shunan.lg.jp/soshiki/40/80582.html",
       "prefecture": "山口県",
       "org": "周南市 プロポーザル情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "「萩・ひとに出会う旅」企画運営業務に係る公募型プロポーザルの実施について",
-      "url": "https://www.city.hagi.lg.jp/site/teijyu/h62159.html",
-      "prefecture": "山口県",
-      "org": "萩市 入札情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
