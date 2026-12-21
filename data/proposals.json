@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20 12:26",
-  "total": 313,
+  "updated_at": "2026-12-21 12:46",
+  "total": 316,
   "proposals": [
     {
       "title": "【選挙管理委員会】統一地方選挙啓発事業委託に係る企画提案競技の実施",
@@ -1475,14 +1475,6 @@
       "is_updated": false
     },
     {
-      "title": "自動運転・隊列走行BRT導入検討プロジェクトマネジメント支援業務 公募型プロポーザル",
-      "url": "https://www.city.higashihiroshima.lg.jp/sangyo/nyusatsu/1/43418.html",
-      "prefecture": "広島県",
-      "org": "東広島市 PFI・プロポーザル",
-      "category": "コンサル・調査・研究",
-      "is_updated": false
-    },
-    {
       "title": "東広島市契約管理システム構築業務に係る公募型プロポーザルの実施について",
       "url": "https://www.city.higashihiroshima.lg.jp/sangyo/nyusatsu/1/45550.html",
       "prefecture": "広島県",
@@ -1651,11 +1643,43 @@
       "is_updated": false
     },
     {
+      "title": "令和８年度韓国旅行会社招請ファムツアー及び商談会開催事業に係る公募型プロポーザル（技術提案）結果の公表",
+      "url": "https://www.pref.okayama.jp/site/321/1070701.html",
+      "prefecture": "岡山県",
+      "org": "岡山県 入札・プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
       "title": "韓国からの訪日個人旅行者誘客促進事業実施に係る業務の公募型プロポーザル（技術提案）結果の公表",
       "url": "https://www.pref.okayama.jp/site/321/1069144.html",
       "prefecture": "岡山県",
       "org": "岡山県 入札・プロポーザル情報",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "令和９年度岡山市情報発信事業「ハレまちの過ごしかた研究所」業務委託企画競争の実施について（予告）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087869.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "映像・動画・PR・広報",
+      "is_updated": false
+    },
+    {
+      "title": "令和９年度岡山市移住プロモーション動画・インタビュー制作業務委託企画競争の実施について（予告）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087885.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "映像・動画・PR・広報",
+      "is_updated": false
+    },
+    {
+      "title": "令和9年度おかやまぐらし相談センター運営業務委託企画競争の実施について（予告）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000087929.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
