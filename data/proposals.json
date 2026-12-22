@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 12:46",
-  "total": 316,
+  "updated_at": "2026-12-22 14:20",
+  "total": 318,
   "proposals": [
     {
       "title": "【選挙管理委員会】統一地方選挙啓発事業委託に係る企画提案競技の実施",
@@ -17,14 +17,6 @@
       "org": "島根県 入札・プロポーザル情報",
       "category": "建築・設計・土木",
       "is_updated": true
-    },
-    {
-      "title": "島根県庁本庁舎受付及び電話交換業務に係る提案競技について",
-      "url": "https://www.pref.shimane.lg.jp/bid_info/bid_kanzai/uketukeoyobidenwakoukan.html",
-      "prefecture": "島根県",
-      "org": "島根県 入札・プロポーザル情報",
-      "category": "その他・委託全般",
-      "is_updated": false
     },
     {
       "title": "保育所入所管理業務改善委託プロポーザル",
@@ -339,6 +331,14 @@
       "is_updated": false
     },
     {
+      "title": "「出雲市立総合医療センターＳＰＤ（物流管理）業務」 指名型プロポーザル受託候補者の募集について",
+      "url": "https://www.city.izumo.shimane.jp/www/contents/1797831849431/index.html",
+      "prefecture": "島根県",
+      "org": "出雲市 プロポーザル情報",
+      "category": "福祉・医療・健康",
+      "is_updated": false
+    },
+    {
       "title": "「出雲市立学校給食センター調理業務委託」公募型プロポーザルの実施について【学校給食課】",
       "url": "https://www.city.izumo.shimane.jp/www/contents/1780538333913/index.html",
       "prefecture": "島根県",
@@ -368,6 +368,14 @@
       "prefecture": "島根県",
       "org": "江津市 入札・契約情報",
       "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
+      "title": "【公募型プロポーザル】鳥取県病院局医療機器調達支援業務",
+      "url": "https://www.pref.tottori.lg.jp/331323.htm",
+      "prefecture": "鳥取県",
+      "org": "鳥取県 入札・調達情報",
+      "category": "コンサル・調査・研究",
       "is_updated": false
     },
     {
@@ -439,6 +447,30 @@
       "url": "https://www.city.sakaiminato.lg.jp/index.php?view=120928",
       "prefecture": "鳥取県",
       "org": "境港市 入札情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "令和９年度委託訓練業務の企画提案募集（広島高等技術専門校）",
+      "url": "https://www.pref.hiroshima.lg.jp/site/nyusatsukeiyaku/itakukunren-hgs.html",
+      "prefecture": "広島県",
+      "org": "広島県 企画提案募集等",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "令和９年度委託訓練業務の企画提案募集（県立福山高等技術専門校）",
+      "url": "https://www.pref.hiroshima.lg.jp/site/nyusatsukeiyaku/itakukunren.html",
+      "prefecture": "広島県",
+      "org": "広島県 企画提案募集等",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "広島県高等学校等奨学金等債権回収業務（公募型プロポーザル）",
+      "url": "https://www.pref.hiroshima.lg.jp/site/nyusatsukeiyaku/syogakukintousaikenkaisyu.html",
+      "prefecture": "広島県",
+      "org": "広島県 企画提案募集等",
       "category": "その他・委託全般",
       "is_updated": false
     },
@@ -2339,27 +2371,11 @@
       "is_updated": false
     },
     {
-      "title": "令和8年度ボートレース徳山グルメイベント開催運営業務委託に係るプロポーザルの実施について",
-      "url": "https://www.city.shunan.lg.jp/soshiki/72/155862.html",
-      "prefecture": "山口県",
-      "org": "周南市 プロポーザル情報",
-      "category": "観光・文化・イベント",
-      "is_updated": false
-    },
-    {
       "title": "徳山駅周辺官民連携管理運営事業に係る実施方針の公表及び説明会の開催(「公募型プロポーザルについて」を追加）",
       "url": "https://www.city.shunan.lg.jp/soshiki/40/80582.html",
       "prefecture": "山口県",
       "org": "周南市 プロポーザル情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "防府市休日診療所オンライン診療体制整備等業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/21/online.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "建築・設計・土木",
       "is_updated": false
     },
     {
