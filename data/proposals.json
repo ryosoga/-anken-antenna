@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-22 14:20",
-  "total": 318,
+  "updated_at": "2026-12-23 13:36",
+  "total": 312,
   "proposals": [
+    {
+      "title": "島根県立中央病院施設警備業務委託に係る提案競技の実施について",
+      "url": "https://www.pref.shimane.lg.jp/bid_info/bid_spch/r2keibigyoumu.html",
+      "prefecture": "島根県",
+      "org": "島根県 入札・プロポーザル情報",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
     {
       "title": "【選挙管理委員会】統一地方選挙啓発事業委託に係る企画提案競技の実施",
       "url": "https://www.pref.shimane.lg.jp/bid_info/bid_shichoson/R9touitsu.html",
@@ -419,14 +427,6 @@
       "is_updated": false
     },
     {
-      "title": "【調達公告】令和８年度鳥取県宇宙産業参入基盤強化事業企画運営業務プロポーザルの実施",
-      "url": "https://www.pref.tottori.lg.jp/329577.htm",
-      "prefecture": "鳥取県",
-      "org": "鳥取県 入札・調達情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
       "title": "鳥取市障がい者相談支援事業業務委託 公募型プロポーザルの実施について",
       "url": "https://www.city.tottori.lg.jp/page/51446.html",
       "prefecture": "鳥取県",
@@ -447,6 +447,14 @@
       "url": "https://www.city.sakaiminato.lg.jp/index.php?view=120928",
       "prefecture": "鳥取県",
       "org": "境港市 入札情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "「ささえ愛コンビニ・プロジェクト」業務委託に係る公募型プロポーザルの実施について",
+      "url": "https://www.town.hino.tottori.jp/item/44295.htm#ContentPane",
+      "prefecture": "鳥取県",
+      "org": "日野町 入札情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
@@ -1811,14 +1819,6 @@
       "is_updated": false
     },
     {
-      "title": "玉野競輪場施設再整備支援業務委託に関するプロポーザルについて",
-      "url": "https://www.city.tamano.lg.jp/soshiki/18/56875.html",
-      "prefecture": "岡山県",
-      "org": "玉野市 入札情報",
-      "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
       "title": "入札・プロポーザル情報",
       "url": "https://www.city.tamano.lg.jp/life/2/15/60/",
       "prefecture": "岡山県",
@@ -2227,6 +2227,14 @@
       "is_updated": false
     },
     {
+      "title": "「功山寺公衆便所新築工事設計委託業務に係る公募型プロポーザル」の質問に対する回答書について",
+      "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/167581.html",
+      "prefecture": "山口県",
+      "org": "下関市 入札・プロポーザル情報",
+      "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
       "title": "「新下関市立病院人事給与制度構築等業務に係る公募型プロポーザル」質問に対する回答書",
       "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/166895.html",
       "prefecture": "山口県",
@@ -2379,75 +2387,11 @@
       "is_updated": false
     },
     {
-      "title": "防府競輪場選手宿舎業務に係る公募型プロポーザル​",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/syukusya-kettei.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "防府市民設民営放課後児童クラブ運営事業者選定に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/19/houkagojidokurabu-puropo.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "防府市一次産業拠点整備基本設計・実施設計業務に関する公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/22/itijisangyokyotenkihonpuro.html",
+      "title": "防府市休日診療所オンライン診療体制整備等業務に係る公募型プロポーザルの優先交渉権者を選定しました",
+      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/21/online.html",
       "prefecture": "山口県",
       "org": "防府市 入札情報",
       "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "防府市ひきこもり支援推進業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/59/proposal-hikikomori2026.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "福祉・医療・健康",
-      "is_updated": false
-    },
-    {
-      "title": "防府競輪活性化イベント・ファンサービス業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/propo-event.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "観光・文化・イベント",
-      "is_updated": false
-    },
-    {
-      "title": "電子契約システム導入事業に関する公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/118/kekka.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
-      "title": "デジタル人材育成事業に関する公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/24/dejitarujinzaijigyou.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
-      "title": "【再公募】防府市基幹相談支援センター運営業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/59/proposal-kikan2026-02.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "福祉・医療・健康",
-      "is_updated": false
-    },
-    {
-      "title": "防府競輪場フードコートテナント業務に係る公募型プロポーザル",
-      "url": "https://www.city.hofu.yamaguchi.jp/soshiki/12/foodcourt-proposal2026-kettei.html",
-      "prefecture": "山口県",
-      "org": "防府市 入札情報",
-      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -2504,6 +2448,14 @@
       "prefecture": "山口県",
       "org": "岩国市 プロポーザル情報",
       "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
+      "title": "長門市ふるさと応援寄附金中間支援等業務委託に係る公募型プロポーザルの実施について",
+      "url": "https://www.city.nagato.yamaguchi.jp/soshiki/13/71642.html",
+      "prefecture": "山口県",
+      "org": "長門市 入札情報",
+      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
