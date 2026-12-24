@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 13:36",
-  "total": 312,
+  "updated_at": "2026-12-24 13:42",
+  "total": 314,
   "proposals": [
     {
       "title": "島根県立中央病院施設警備業務委託に係る提案競技の実施について",
@@ -1619,7 +1619,7 @@
       "is_updated": false
     },
     {
-      "title": "十日市小・中学校改築工事基本・実施設計業務の公募型プロポーザルの実施について",
+      "title": "十日市小・中学校改築工事基本・実施設計業務の公募型プロポーザルの実施",
       "url": "https://www.city.miyoshi.hiroshima.jp/site/education-report/31329.html",
       "prefecture": "広島県",
       "org": "三次市 プロポーザル情報",
@@ -1635,7 +1635,7 @@
       "is_updated": false
     },
     {
-      "title": "三次市立三次小学校改築工事基本・実施設計業務の公募型プロポーザルの実施について",
+      "title": "三次市立三次小学校改築工事基本・実施設計業務の公募型プロポーザルの実施",
       "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/35/41081.html",
       "prefecture": "広島県",
       "org": "三次市 プロポーザル情報",
@@ -1695,6 +1695,14 @@
       "url": "https://www.pref.okayama.jp/site/321/1069144.html",
       "prefecture": "岡山県",
       "org": "岡山県 入札・プロポーザル情報",
+      "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "令和9年度外国語指導助手派遣業務委託企画競争実施について【質問及び回答】（学校指導課）令和8年12月24日（木曜日）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000088100.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
       "category": "その他・委託全般",
       "is_updated": false
     },
@@ -1835,6 +1843,14 @@
       "is_updated": false
     },
     {
+      "title": "笠岡市避難行動要支援者台帳システム構築業務に係る公募型プロポーザルについて",
+      "url": "https://www.city.kasaoka.okayama.jp/soshiki/19/75717.html",
+      "prefecture": "岡山県",
+      "org": "笠岡市 入札情報",
+      "category": "IT・DX・システム開発",
+      "is_updated": false
+    },
+    {
       "title": "【公募型プロポーザル】入札契約関連事務システム導入業務",
       "url": "https://www.city.niimi.okayama.jp/business/business_detail/index/7913",
       "prefecture": "岡山県",
@@ -1872,6 +1888,14 @@
       "prefecture": "岡山県",
       "org": "真庭市 入札情報",
       "category": "建築・設計・土木",
+      "is_updated": false
+    },
+    {
+      "title": "真庭市脱炭素社会に向けた市民会議等運営業務に係る公募型プロポーザル実施について",
+      "url": "https://www.city.maniwa.lg.jp/soshiki/150/117185.html",
+      "prefecture": "岡山県",
+      "org": "真庭市 入札情報",
+      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -2448,14 +2472,6 @@
       "prefecture": "山口県",
       "org": "岩国市 プロポーザル情報",
       "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "長門市ふるさと応援寄附金中間支援等業務委託に係る公募型プロポーザルの実施について",
-      "url": "https://www.city.nagato.yamaguchi.jp/soshiki/13/71642.html",
-      "prefecture": "山口県",
-      "org": "長門市 入札情報",
-      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
