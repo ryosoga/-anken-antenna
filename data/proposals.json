@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 13:24",
-  "total": 316,
+  "updated_at": "2026-12-26 13:22",
+  "total": 315,
   "proposals": [
     {
       "title": "島根県立中央病院施設警備業務委託に係る提案競技の実施について",
@@ -17,14 +17,6 @@
       "org": "島根県 入札・プロポーザル情報",
       "category": "その他・委託全般",
       "is_updated": false
-    },
-    {
-      "title": "【総務部管財課】島根県有庁舎等施設管理業務提案競技について",
-      "url": "https://www.pref.shimane.lg.jp/bid_info/bid_kanzai/shisetsukanri-teian.html",
-      "prefecture": "島根県",
-      "org": "島根県 入札・プロポーザル情報",
-      "category": "建築・設計・土木",
-      "is_updated": true
     },
     {
       "title": "保育所入所管理業務改善委託プロポーザル",
@@ -320,14 +312,6 @@
       "prefecture": "島根県",
       "org": "松江市 入札・契約情報",
       "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
-      "title": "「浜田市シルバーハウジング生活援助員派遣事業業務委託」事業者選定に係る公募型プロポーザルの実施について",
-      "url": "https://www.city.hamada.shimane.jp/www/contents/1793066870466/index.html",
-      "prefecture": "島根県",
-      "org": "浜田市 入札・調達情報",
-      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -1896,6 +1880,14 @@
       "prefecture": "岡山県",
       "org": "真庭市 入札情報",
       "category": "その他・委託全般",
+      "is_updated": false
+    },
+    {
+      "title": "浅口市立小・中・義務教育学校ウォーターサーバー設置業務公募型プロポーザル実施について",
+      "url": "https://www.city.asakuchi.lg.jp/page/23939.html",
+      "prefecture": "岡山県",
+      "org": "浅口市 入札情報",
+      "category": "教育・研修・ワークショップ",
       "is_updated": false
     },
     {
