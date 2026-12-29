@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 13:30",
-  "total": 323,
+  "updated_at": "2026-12-29 14:44",
+  "total": 318,
   "proposals": [
     {
       "title": "島根県立中央病院施設警備業務委託に係る提案競技の実施について",
@@ -1659,6 +1659,14 @@
       "is_updated": false
     },
     {
+      "title": "岡山市就労準備支援事業委託に係る企画競争の実施について（予告）",
+      "url": "https://www.city.okayama.jp/jigyosha/0000086179.html",
+      "prefecture": "岡山県",
+      "org": "岡山市 企画競争情報",
+      "category": "福祉・医療・健康",
+      "is_updated": false
+    },
+    {
       "title": "岡山市就職サポート事業等委託に係る企画競争の実施について（予告）",
       "url": "https://www.city.okayama.jp/jigyosha/0000086180.html",
       "prefecture": "岡山県",
@@ -1707,7 +1715,7 @@
       "is_updated": false
     },
     {
-      "title": "岡山市公民館等47施設LED化ESCO事業に係る企画競争の実施について",
+      "title": "岡山市公民館等47施設LED化ESCO事業に係る企画競争の実施について（質問及び回答）",
       "url": "https://www.city.okayama.jp/jigyosha/0000087509.html",
       "prefecture": "岡山県",
       "org": "岡山市 企画競争情報",
@@ -1920,38 +1928,6 @@
       "prefecture": "山口県",
       "org": "山口県 入札・調達・売却",
       "category": "映像・動画・PR・広報",
-      "is_updated": false
-    },
-    {
-      "title": "山口きらら博記念公園体験学習施設・アーバンスポーツ施設コンテンツ導入業務公募型プロポーザルについて質問回答表を掲載します。",
-      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/256/354863.html",
-      "prefecture": "山口県",
-      "org": "山口県 入札・調達・売却",
-      "category": "映像・動画・PR・広報",
-      "is_updated": false
-    },
-    {
-      "title": "山口きらら博記念公園体験学習施設・アーバンスポーツ施設コンテンツ導入業務公募型プロポーザルの実施について",
-      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/256/350625.html",
-      "prefecture": "山口県",
-      "org": "山口県 入札・調達・売却",
-      "category": "映像・動画・PR・広報",
-      "is_updated": false
-    },
-    {
-      "title": "山口県地域公共交通ビジョン策定支援業務に係る公募型プロポーザルの実施について",
-      "url": "https://www.pref.yamaguchi.lg.jp/press/351041.html",
-      "prefecture": "山口県",
-      "org": "山口県 入札・調達・売却",
-      "category": "コンサル・調査・研究",
-      "is_updated": false
-    },
-    {
-      "title": "（受付終了）山口県モビリティデータ連携基盤構築業務委託に係る公募型プロポーザルの実施について",
-      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/94/345192.html",
-      "prefecture": "山口県",
-      "org": "山口県 入札・調達・売却",
-      "category": "IT・DX・システム開発",
       "is_updated": false
     },
     {
@@ -2240,14 +2216,6 @@
       "prefecture": "山口県",
       "org": "下関市 入札・プロポーザル情報",
       "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "「新下関市立病院人事給与制度構築等業務に係る公募型プロポーザル」質問に対する回答書",
-      "url": "https://www.city.shimonoseki.lg.jp/site/nyuusatu/166895.html",
-      "prefecture": "山口県",
-      "org": "下関市 入札・プロポーザル情報",
-      "category": "その他・委託全般",
       "is_updated": false
     },
     {
@@ -2560,14 +2528,6 @@
       "prefecture": "山口県",
       "org": "山陽小野田市 入札情報",
       "category": "IT・DX・システム開発",
-      "is_updated": false
-    },
-    {
-      "title": "上関町地域公共交通計画策定支援業務に係る公募型プロポーザルの実施について",
-      "url": "https://www.town.kaminoseki.lg.jp/%e4%b8%8a%e9%96%a2%e7%94%ba%e5%9c%b0%e5%9f%9f%e5%85%ac%e5%85%b1%e4%ba%a4%e9%80%9a%e8%a8%88%e7%94%bb%e7%ad%96%e5%ae%9a%e6%94%af%e6%8f%b4%e6%a5%ad%e5%8b%99%e3%81%ab%e4%bf%82%e3%82%8b%e5%85%ac%e5%8b%9f.html",
-      "prefecture": "山口県",
-      "org": "上関町 入札情報",
-      "category": "コンサル・調査・研究",
       "is_updated": false
     },
     {
