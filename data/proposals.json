@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 13:51",
-  "total": 318,
+  "updated_at": "2027-01-01 14:07",
+  "total": 317,
   "proposals": [
     {
       "title": "島根県立中央病院施設警備業務委託に係る提案競技の実施について",
@@ -200,14 +200,6 @@
       "prefecture": "島根県",
       "org": "松江市 入札・契約情報",
       "category": "その他・委託全般",
-      "is_updated": false
-    },
-    {
-      "title": "大手前広場乗船場「観光情報拠点施設」飲食店運営事業者募集プロポーザル",
-      "url": "https://www.city.matsue.lg.jp/boshuu/24714.html",
-      "prefecture": "島根県",
-      "org": "松江市 入札・契約情報",
-      "category": "建築・設計・土木",
       "is_updated": false
     },
     {
@@ -1571,11 +1563,11 @@
       "is_updated": false
     },
     {
-      "title": "令和8年度廿日市市中学校部活動地域展開に関する業務委託公募型プロポーザル",
-      "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/57/126736.html",
+      "title": "廿⽇市市こども課窓⼝関連業務及び廿日市市総合健康福祉センター総合案内・貸館受付業務委託に関する公募型プロポーザル（結果の掲載）",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/35/140354.html",
       "prefecture": "広島県",
       "org": "廿日市市 入札・プロポーザル情報",
-      "category": "その他・委託全般",
+      "category": "福祉・医療・健康",
       "is_updated": false
     },
     {
@@ -1824,6 +1816,14 @@
       "prefecture": "岡山県",
       "org": "笠岡市 入札情報",
       "category": "コンサル・調査・研究",
+      "is_updated": false
+    },
+    {
+      "title": "笠岡市避難行動要支援者台帳システム構築業務に係る公募型プロポーザルについて",
+      "url": "https://www.city.kasaoka.okayama.jp/soshiki/19/75717.html",
+      "prefecture": "岡山県",
+      "org": "笠岡市 入札情報",
+      "category": "IT・DX・システム開発",
       "is_updated": false
     },
     {
@@ -2496,14 +2496,6 @@
       "prefecture": "山口県",
       "org": "岩国市 プロポーザル情報",
       "category": "建築・設計・土木",
-      "is_updated": false
-    },
-    {
-      "title": "「山陽小野田市水道事業マッピングシステム構築業務委託」（公募型プロポーザル）の実施について（更新）",
-      "url": "https://www.city.sanyo-onoda.lg.jp/site/suidou/puropo-zaru-mappingu.html",
-      "prefecture": "山口県",
-      "org": "山陽小野田市 入札情報",
-      "category": "IT・DX・システム開発",
       "is_updated": false
     },
     {
